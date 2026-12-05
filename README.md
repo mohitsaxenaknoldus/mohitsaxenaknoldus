@@ -73,7 +73,7 @@
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohitsaxenaknoldus&theme=dark)](https://git.io/streak-stats)
 
 ---
-⏳ **Year Progress** { ███████████████████████████▁▁▁ } 92.47 % as on ⏰ 3-Dec-2026
+⏳ **Year Progress** { ███████████████████████████▁▁▁ } 92.67 % as on ⏰ 4-Dec-2026
 
 ---
 ### <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20vw" /> A Famous Fact/Quote:
